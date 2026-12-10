@@ -1,8 +1,8 @@
-:HL["/nadia-kamal-portfolio-template/_next/static/chunks/34ylxjqzgbcwf.css","style"]
+:HL["/nader-kamal-portfolio-template/_next/static/chunks/34ylxjqzgbcwf.css","style"]
 :HL["https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Epilogue:wght@300;400;500;600&family=Alexandria:wght@300;400;500;600&display=swap","style"]
-:HL["/nadia-kamal-portfolio-template/img/cover-tidepool.png","image"]
+:HL["/nader-kamal-portfolio-template/img/cover-tidepool.png","image"]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":{"n":"slug","t":"d","k":"tidepool","s":[]},"h":96,"c":"$Q4"}]]
 2:[["children",{"s":"work","h":96,"c":"$Q3"}]]
 1:[["children",{"s":{"n":"locale","t":"d","k":"ar","s":[]},"h":112,"c":"$Q2"}]]
-0:{"b":"-S9_IHK2df5NIxzA0gVmg","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"Xo-DhB6tJu8WwZId6sX7J","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
