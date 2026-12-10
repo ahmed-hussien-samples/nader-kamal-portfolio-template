@@ -1,0 +1,6 @@
+:HL["/nadia-kamal-portfolio-template/_next/static/chunks/34ylxjqzgbcwf.css","style"]
+:HL["https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Epilogue:wght@300;400;500;600&family=Alexandria:wght@300;400;500;600&display=swap","style"]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":"contact","h":96,"c":"$Q3"}]]
+1:[["children",{"s":{"n":"locale","t":"d","k":"ar","s":[]},"h":112,"c":"$Q2"}]]
+0:{"b":"icDDoWqDurbnuy3uLQFVP","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
